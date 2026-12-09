@@ -208,7 +208,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   display: inline-block; font-family: var(--label); font-weight: 800; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
   color: #9A3D00; background: #FFE9D2; border-radius: 999px; padding: .4rem .95rem; margin-bottom: 1.2rem;
 }
-.pistes { display: grid; grid-template-columns: 1fr auto 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 3rem; align-items: stretch; }
+.pistes { display: grid; grid-template-columns: 1fr auto 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 3rem; align-items: start; }
 .piste { background: var(--creme); border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.4rem); border-top: 6px solid var(--c); }
 .piste .lettre { font-family: var(--label); font-weight: 800; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
 .piste h3 { font-size: 1.7rem; margin: .35rem 0 .9rem; }
@@ -223,6 +223,11 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .pesee .plus::before { content: '+'; background: var(--feuille); }
 .pesee .moins::before { content: '–'; background: #B4553A; }
 .ou { align-self: center; font-family: var(--titre); font-size: 1.3rem; color: var(--gris); }
+.calcul { margin-top: .9rem; font-size: 1rem; }
+.calcul strong { font-family: var(--titre); font-weight: 400; font-size: 1.08rem; display: block; margin-bottom: .4rem; }
+.calcul ol { margin: 0 0 .8rem; padding-left: 1.3rem; display: grid; gap: .3rem; }
+.calcul p { margin: 0; color: #3d372e; }
+.piste p strong { font-weight: 700; }
 .conclusion { margin-top: 2.2rem; font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); }
 
 /* ---------- Participer ---------- */
@@ -593,14 +598,25 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
       <article class="piste apparait" style="--c:#62A5BC">
         <span class="lettre" data-i18n="fin.b.lettre">Option B</span>
         <h3 data-i18n="fin.b.titre">Le partenariat avec la Métropole</h3>
-        <p data-i18n="fin.b.texte">La Métropole Aix-Marseille-Provence propose déjà des composteurs à 10&nbsp;€ et cherche à réduire les déchets organiques à la source. Nous lui demandons de financer une année pilote&nbsp;: 1&#8239;000 élèves de 6<sup>e</sup>, dans 3 à 5 collèges, reçoivent chacun un composteur et une initiation à la permaculture en EMC.</p>
+        <p data-i18n="fin.b.texte">Nous venons quand même dans les classes de 6<sup>e</sup> pour présenter notre projet. Les élèves repartent avec un flyer, et leur famille peut participer.</p>
+        <p data-i18n="fin.b.change"><strong>Ce qui change&nbsp;:</strong> ce n'est plus la famille qui achète le composteur 15&nbsp;€. C'est la Métropole Aix-Marseille-Provence qui le paie. Elle propose déjà des composteurs à 10&nbsp;€ et elle veut moins de déchets dans les poubelles.</p>
         <ul class="pesee">
-          <li class="plus" data-i18n="fin.b.plus1">La famille paie 10&nbsp;€ au lieu d'environ 45&nbsp;€, ou rien si la Métropole prend tout en charge.</li>
-          <li class="plus" data-i18n="fin.b.plus2">Le projet se rembourse en 12 mois, ou en moins de 2 ans si 60&nbsp;% des familles compostent vraiment.</li>
-          <li class="moins" data-i18n="fin.b.moins1">En appartement, le grand composteur en bois ne convient pas&nbsp;: il faut un lombricomposteur ou un composteur partagé.</li>
-          <li class="moins" data-i18n="fin.b.moins2">Les professeurs ne sont pas des experts en permaculture&nbsp;: il faut leur fournir des fiches prêtes à l'emploi.</li>
+          <li class="plus" data-i18n="fin.b.plus1">La famille paie 10&nbsp;€ au lieu d'environ 45&nbsp;€, ou rien du tout si la Métropole paie tout.</li>
+          <li class="plus" data-i18n="fin.b.plus2">En appartement, nous donnons un petit composteur, à vider dans un plus grand installé près de l'immeuble.</li>
+          <li class="plus" data-i18n="fin.b.plus3">En un an environ, la Métropole a récupéré l'argent qu'elle a dépensé.</li>
+          <li class="moins" data-i18n="fin.b.moins1">Si seulement 6 familles sur 10 compostent vraiment, il faut presque 2 ans.</li>
         </ul>
-        <p class="cle"><span data-i18n="fin.b.cle">52&#8239;950&nbsp;€ économisés par an</span><small data-i18n="fin.b.clenote">sur le traitement des déchets (1&#8239;000 foyers × 150&nbsp;kg × 353&nbsp;€ la tonne), pour 50&#8239;000 à 60&#8239;000&nbsp;€ investis la première année</small></p>
+        <p class="cle"><span data-i18n="fin.b.cle">52&#8239;950&nbsp;€ économisés chaque année par la Métropole</span></p>
+        <div class="calcul">
+          <strong data-i18n="fin.b.calcul.titre">D'où vient ce chiffre&nbsp;?</strong>
+          <ol>
+            <li data-i18n="fin.b.calcul.1">La Métropole paie 353&nbsp;€ pour ramasser et traiter chaque tonne de déchets.</li>
+            <li data-i18n="fin.b.calcul.2">Une famille qui composte jette environ 150&nbsp;kg de moins par an.</li>
+            <li data-i18n="fin.b.calcul.3">Avec 1&#8239;000 familles, cela fait 150 tonnes de déchets en moins.</li>
+            <li data-i18n="fin.b.calcul.4">150 tonnes × 353&nbsp;€ = 52&#8239;950&nbsp;€ que la Métropole n'a plus à payer.</li>
+          </ol>
+          <p data-i18n="fin.b.calcul.fin">Le projet coûte entre 50&#8239;000 et 60&#8239;000&nbsp;€ la première année&nbsp;: il est donc remboursé en un an environ.</p>
+        </div>
       </article>
     </div>
     <p class="conclusion apparait" data-i18n="fin.conclusion">Le choix n'est pas encore fait. Et vous, quelle option choisiriez-vous&nbsp;?</p>
@@ -768,13 +784,19 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'fin.ou': 'or',
     'fin.b.lettre': 'Option B',
     'fin.b.titre': 'A partnership with the Metropolis',
-    'fin.b.texte': 'The Aix-Marseille-Provence Metropolis already offers composters for €10 and wants to cut organic waste at the source. We ask it to fund a pilot year: 1,000 Year 7 students (6<sup>e</sup>), in 3 to 5 schools, each receive a composter and an introduction to permaculture in civics class (EMC).',
-    'fin.b.plus1': 'Families pay €10 instead of about €45, or nothing if the Metropolis covers the full cost.',
-    'fin.b.plus2': 'The project pays for itself in 12 months, or in under 2 years if 60% of families really compost.',
-    'fin.b.moins1': 'In a flat, the big wooden composter does not fit: families need a worm composter or a shared one.',
-    'fin.b.moins2': 'Teachers are not permaculture experts: they need ready-to-use lesson sheets.',
-    'fin.b.cle': '€52,950 saved every year',
-    'fin.b.clenote': 'on waste handling (1,000 households × 150 kg × €353 per tonne), for €50,000–60,000 invested in the first year',
+    'fin.b.texte': 'We still visit Year 7 classes (6<sup>e</sup>) to present our project. Students take a flyer home, and their family can join in.',
+    'fin.b.change': '<strong>What changes:</strong> the family no longer buys the composter for €15. The Aix-Marseille-Provence Metropolis pays for it. It already offers composters for €10 and it wants less waste in the bins.',
+    'fin.b.plus1': 'Families pay €10 instead of about €45, or nothing at all if the Metropolis pays for everything.',
+    'fin.b.plus2': 'In a flat, we give a small composter that families empty into a bigger one placed near their building.',
+    'fin.b.plus3': 'After about one year, the Metropolis has got back the money it spent.',
+    'fin.b.moins1': 'If only 6 families out of 10 really compost, it takes almost 2 years.',
+    'fin.b.cle': '€52,950 saved every year by the Metropolis',
+    'fin.b.calcul.titre': 'Where does this number come from?',
+    'fin.b.calcul.1': 'The Metropolis pays €353 to collect and treat each tonne of waste.',
+    'fin.b.calcul.2': 'A family that composts throws away about 150 kg less each year.',
+    'fin.b.calcul.3': 'With 1,000 families, that makes 150 tonnes less waste.',
+    'fin.b.calcul.4': '150 tonnes × €353 = €52,950 that the Metropolis no longer has to pay.',
+    'fin.b.calcul.fin': 'The project costs between €50,000 and €60,000 in the first year, so it is paid back in about one year.',
     'fin.conclusion': 'The choice has not been made yet. Which option would you pick?',
 
     'part.etiquette': '06 · Get involved',
