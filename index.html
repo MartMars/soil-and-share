@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soil &amp; Share · Des potagers partagés, nourris par le compost</title>
+<meta name="description" content="Soil &amp; Share : des potagers ouverts à tous dans les quartiers, nourris par le compost des familles. Un projet d'élèves de 3e.">
+<meta property="og:title" content="Soil &amp; Share · Black gold, green life">
+<meta property="og:description" content="Des potagers partagés, nourris par le compost des familles.">
+<meta property="og:image" content="assets/affiche.jpg">
+<meta name="theme-color" content="#4E843A">
+<link rel="icon" type="image/png" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Raleway:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.className = 'js';</script>
+<style>
+:root {
+  --vert: #4E843A;
+  --vert-fonce: #2B4A21;
+  --vert-vif: #8DB80A;
+  --feuille: #4F8A00;
+  --vert-pale: #E9F0CF;
+  --creme: #FAF6EC;
+  --blanc: #FFFFFF;
+  --terre: #2A1D13;
+  --terre-2: #3A2A1D;
+  --bois: #C98B4A;
+  --encre: #27221B;
+  --gris: #6A6256;
+  --orange: #F47A0C;
+  --rouge: #E3271C;
+  --sable: #F3C97C;
+  --bleu: #62A5BC;
+  --titre: 'Bree Serif', Georgia, 'Times New Roman', serif;
+  --label: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
+  --texte: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --largeur: 1120px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  font-family: var(--texte);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--encre);
+  background: var(--creme);
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--vert); }
+h1, h2, h3 { font-family: var(--titre); font-weight: 400; line-height: 1.12; margin: 0; }
+p { margin: 0 0 1em; }
+.conteneur { width: min(var(--largeur), 100% - 2.5rem); margin-inline: auto; }
+.etiquette {
+  font-family: var(--label);
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--feuille);
+  margin: 0 0 1rem;
+}
+section { padding: clamp(4rem, 9vw, 7rem) 0; }
+.titre-section { font-size: clamp(1.9rem, 3.6vw, 2.8rem); max-width: 20ch; margin-bottom: 1.25rem; }
+.chapeau { font-size: 1.2rem; max-width: 60ch; color: #3d372e; }
+
+/* ---------- En-tête ---------- */
+.entete {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(250, 246, 236, .94);
+  backdrop-filter: saturate(1.2) blur(6px);
+  border-bottom: 1px solid rgba(39, 34, 27, .1);
+}
+.entete .conteneur { display: flex; align-items: center; gap: 1.5rem; height: 68px; }
+.marque { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--vert-fonce); }
+.marque img { width: 42px; height: 42px; border-radius: 50%; background: #fff; padding: 4px; box-shadow: 0 0 0 1px rgba(39,34,27,.1); }
+.marque span { font-family: var(--titre); font-size: 1.3rem; white-space: nowrap; }
+.nav { display: flex; gap: 1.5rem; margin-left: auto; }
+.nav a {
+  font-family: var(--label); font-weight: 600; font-size: .86rem;
+  color: var(--encre); text-decoration: none; padding: .4rem 0;
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover { border-bottom-color: var(--vert-vif); }
+.langue {
+  display: flex; border: 1.5px solid var(--vert-fonce); border-radius: 999px; overflow: hidden; flex: none;
+}
+.langue button {
+  font-family: var(--label); font-weight: 700; font-size: .78rem; letter-spacing: .08em;
+  border: 0; background: transparent; color: var(--vert-fonce);
+  padding: .38rem .8rem; cursor: pointer;
+}
+.langue button[aria-pressed="true"] { background: var(--vert-fonce); color: #fff; }
+.langue button:focus-visible, .bouton:focus-visible, .nav a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* ---------- Accueil ---------- */
+.accueil { background: var(--vert); color: #fff; padding: clamp(3rem, 7vw, 5.5rem) 0 0; position: relative; overflow: hidden; }
+.accueil .conteneur { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.slogan {
+  font-family: var(--label); font-weight: 800; font-size: .85rem; letter-spacing: .32em;
+  text-transform: uppercase; color: #DDEBA6; margin: 0 0 1.4rem;
+}
+.accueil h1 { font-size: clamp(2.5rem, 5.6vw, 4.4rem); line-height: 1.04; margin-bottom: 1.5rem; }
+.accueil h1 em { font-style: normal; color: #DDEBA6; }
+.accueil .intro { font-size: 1.25rem; max-width: 34em; color: #F2F6E6; }
+.actions { display: flex; flex-wrap: wrap; gap: .9rem; margin: 2rem 0 1.2rem; }
+.bouton {
+  display: inline-block; font-family: var(--label); font-weight: 700; font-size: .95rem;
+  text-decoration: none; padding: .95rem 1.6rem; border-radius: 999px; border: 2px solid transparent;
+  cursor: pointer; transition: transform .15s ease, background .15s ease;
+}
+.bouton:hover { transform: translateY(-2px); }
+.bouton-plein { background: #fff; color: var(--vert-fonce); }
+.bouton-contour { border-color: rgba(255,255,255,.75); color: #fff; }
+.bouton-vert { background: var(--vert); color: #fff; }
+.bouton-vert:hover { background: var(--vert-fonce); }
+.signature { font-size: .98rem; color: #DCE7CC; margin: 0; }
+.medaillon {
+  background: #fff; border-radius: 50%; aspect-ratio: 1; width: min(100%, 430px); margin-inline: auto;
+  display: grid; place-items: center; box-shadow: 0 30px 60px -30px rgba(20, 40, 12, .7);
+}
+.medaillon img { width: 80%; }
+.courbe { display: block; width: 100%; height: clamp(50px, 8vw, 110px); margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+
+/* ---------- Constat ---------- */
+.constat { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.question {
+  font-family: var(--titre); font-size: clamp(1.8rem, 3.8vw, 3rem); line-height: 1.15;
+  max-width: 22ch; margin: 0 0 1.5rem; color: var(--vert-fonce);
+}
+.problemes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3.5rem; padding: 0; list-style: none; }
+.problemes li { border-top: 4px solid var(--c, var(--vert-vif)); padding-top: 1.1rem; }
+.problemes .num { font-family: var(--label); font-weight: 800; font-size: .78rem; letter-spacing: .16em; color: var(--gris); }
+.problemes h3 { font-size: 1.35rem; margin: .35rem 0 .6rem; }
+.problemes p { font-size: 1.02rem; color: #3d372e; margin: 0; }
+
+.chiffres {
+  margin-top: 4rem; background: #fff; border-radius: 28px; padding: clamp(1.75rem, 4vw, 3rem);
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 2.75rem); align-items: center;
+  box-shadow: 0 1px 0 rgba(39,34,27,.08);
+}
+.anneau { display: flex; align-items: center; gap: 1.5rem; }
+.anneau svg { width: 140px; flex: none; }
+.anneau-texte strong, .chiffre strong { display: block; font-family: var(--titre); font-weight: 400; font-size: 1.15rem; line-height: 1.25; }
+.anneau-texte span, .chiffre span.note { display: block; font-size: .95rem; color: var(--gris); margin-top: .35rem; }
+.chiffre { border-left: 1px solid rgba(39,34,27,.14); padding-left: clamp(1.25rem, 3vw, 2.5rem); }
+.chiffre .gros { font-family: var(--titre); font-size: clamp(2.6rem, 5vw, 3.8rem); line-height: 1; color: var(--vert); margin-bottom: .5rem; }
+.sources { font-size: .88rem; color: var(--gris); margin: 1.1rem 0 0; }
+
+/* ---------- Pour qui ---------- */
+.public { background: #fff; }
+.public .grille { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.duo { display: grid; gap: 2rem; }
+.duo article { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: start; }
+.pastille { width: 64px; height: 64px; border-radius: 50%; background: var(--vert-pale); display: grid; place-items: center; }
+.pastille svg { width: 38px; }
+.duo h3 { font-size: 1.45rem; margin-bottom: .4rem; }
+.duo p { margin: 0; }
+
+/* ---------- Solution ---------- */
+.etapes { list-style: none; padding: 0; margin: 3.5rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; position: relative; }
+.etapes::before {
+  content: ''; position: absolute; left: 12%; right: 12%; top: 58px; border-top: 3px dashed var(--vert-vif); opacity: .7;
+}
+.etapes li { position: relative; }
+.vignette { width: 116px; height: 116px; border-radius: 50%; background: #fff; display: grid; place-items: center; position: relative; box-shadow: 0 0 0 6px var(--creme); }
+.vignette svg { width: 78px; }
+.vignette b {
+  position: absolute; top: -4px; right: -4px; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--vert-fonce); color: #fff; font-family: var(--titre); font-weight: 400; font-size: 1.05rem;
+  display: grid; place-items: center;
+}
+.etapes h3 { font-size: 1.35rem; margin: 1.3rem 0 .55rem; }
+.etapes p { font-size: 1.02rem; margin: 0; color: #3d372e; }
+.aparte {
+  margin-top: 3.5rem; border-left: 4px solid var(--orange); padding: .35rem 0 .35rem 1.4rem; max-width: 62ch;
+}
+.aparte strong { font-family: var(--titre); font-weight: 400; font-size: 1.2rem; display: block; margin-bottom: .2rem; }
+.aparte p { margin: 0; }
+
+/* ---------- Potagers ---------- */
+.potagers { background: var(--vert-fonce); color: #F4F6EA; }
+.potagers .etiquette { color: #C5DC6A; }
+.potagers .grille { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.potagers p { color: #E3EAD3; max-width: 54ch; }
+.roles { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.roles li {
+  font-family: var(--label); font-weight: 700; font-size: .82rem; letter-spacing: .06em;
+  border: 1.5px solid rgba(255,255,255,.45); border-radius: 999px; padding: .4rem 1rem;
+}
+.dessin { width: min(100%, 460px); margin-inline: auto; }
+.equipement { margin-top: clamp(3rem, 6vw, 4.5rem); border-top: 1px solid rgba(255,255,255,.2); padding-top: 2.5rem; display: grid; grid-template-columns: .75fr 1.25fr; gap: clamp(2rem, 5vw, 4rem); }
+.equipement h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+.liste-coche { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .55rem 1.5rem; }
+.liste-coche li { padding-left: 1.6rem; position: relative; }
+.liste-coche li::before { content: ''; position: absolute; left: 0; top: .5em; width: .7rem; height: .7rem; border-radius: 50%; background: var(--vert-vif); }
+.resultats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.resultats div strong { display: block; font-family: var(--titre); font-weight: 400; font-size: clamp(1.45rem, 2.3vw, 1.9rem); line-height: 1.1; color: #DDEBA6; white-space: nowrap; }
+.resultats div span { display: block; font-size: .98rem; color: #D5DEC2; margin-top: .4rem; }
+
+/* ---------- Budget ---------- */
+.budget { background: var(--terre); color: #F4EEE2; }
+.budget .etiquette { color: var(--sable); }
+.budget .chapeau { color: #D9CDBB; }
+.tableau { width: 100%; border-collapse: collapse; margin-top: 2.5rem; }
+.tableau th {
+  font-family: var(--label); font-weight: 700; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase;
+  text-align: left; color: #B9AA94; padding: 0 0 .9rem; border-bottom: 1px solid rgba(255,255,255,.25);
+}
+.tableau td { padding: 1.35rem 1rem 1.35rem 0; border-bottom: 1px solid rgba(255,255,255,.14); vertical-align: baseline; }
+.tableau td:first-child { font-family: var(--titre); font-size: 1.3rem; }
+.tableau td:nth-child(2) { color: #D9CDBB; }
+.tableau .montant, .tableau th:last-child { text-align: right; padding-right: 0; }
+.tableau .montant { font-family: var(--titre); font-size: 1.5rem; white-space: nowrap; }
+.tableau tr.total td { border-bottom: 0; padding-top: 1.7rem; }
+.tableau tr.total .montant { font-size: clamp(2rem, 4.5vw, 3rem); color: var(--sable); }
+.precision { margin-top: 1.5rem; font-size: 1rem; color: #C9BCA8; max-width: 64ch; }
+
+/* ---------- Financement ---------- */
+.financement { background: #fff; }
+.debat {
+  display: inline-block; font-family: var(--label); font-weight: 800; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+  color: #9A3D00; background: #FFE9D2; border-radius: 999px; padding: .4rem .95rem; margin-bottom: 1.2rem;
+}
+.pistes { display: grid; grid-template-columns: 1fr auto 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 3rem; align-items: stretch; }
+.piste { background: var(--creme); border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.4rem); border-top: 6px solid var(--c); }
+.piste .lettre { font-family: var(--label); font-weight: 800; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
+.piste h3 { font-size: 1.7rem; margin: .35rem 0 .9rem; }
+.piste .cle { font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); border-top: 1px solid rgba(39,34,27,.14); margin-top: 1.4rem; padding-top: 1.1rem; }
+.piste .cle small { display: block; font-family: var(--texte); font-size: .95rem; color: var(--gris); margin-top: .25rem; }
+.pesee { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .55rem; font-size: 1.02rem; }
+.pesee li { padding-left: 1.9rem; position: relative; }
+.pesee li::before {
+  position: absolute; left: 0; top: .12em; width: 1.3rem; height: 1.3rem; border-radius: 50%;
+  font-family: var(--label); font-weight: 800; font-size: .9rem; line-height: 1.3rem; text-align: center; color: #fff;
+}
+.pesee .plus::before { content: '+'; background: var(--feuille); }
+.pesee .moins::before { content: '–'; background: #B4553A; }
+.ou { align-self: center; font-family: var(--titre); font-size: 1.3rem; color: var(--gris); }
+.conclusion { margin-top: 2.2rem; font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); }
+
+/* ---------- Participer ---------- */
+.participer .grille { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.formulaire { margin-top: 2rem; display: grid; gap: 1.1rem; max-width: 520px; }
+.champ label, .choix legend { display: block; font-family: var(--label); font-weight: 700; font-size: .82rem; letter-spacing: .04em; margin-bottom: .4rem; }
+.champ input {
+  width: 100%; font: inherit; padding: .8rem 1rem; border: 1.5px solid #CFC6B4; border-radius: 12px; background: #fff; color: var(--encre);
+}
+.champ input:focus { outline: 3px solid rgba(141,184,10,.45); border-color: var(--feuille); }
+.choix { border: 0; padding: 0; margin: .3rem 0 0; display: grid; gap: .5rem; }
+.choix label { display: flex; gap: .7rem; align-items: center; font-size: 1.05rem; cursor: pointer; }
+.choix input { width: 1.15rem; height: 1.15rem; accent-color: var(--vert); }
+.formulaire .bouton { justify-self: start; margin-top: .5rem; border: 0; font-size: 1rem; }
+.mention { font-size: .9rem; color: var(--gris); margin: 0; }
+.merci { margin-top: 2rem; background: var(--vert-pale); border-radius: 20px; padding: 1.75rem; max-width: 520px; }
+.merci h3 { font-size: 1.6rem; color: var(--vert-fonce); margin-bottom: .5rem; }
+.merci p { margin: 0; }
+.affiches { position: relative; padding-bottom: 1.5rem; }
+.affiches figure { margin: 0; }
+.affiche-grande img { border-radius: 6px; box-shadow: 0 24px 50px -24px rgba(39,34,27,.55); transform: rotate(1.5deg); width: min(100%, 380px); margin-left: auto; }
+.affiche-petite { position: absolute; left: 0; bottom: 0; width: 150px; transform: rotate(-5deg); }
+.affiche-petite img { border-radius: 4px; box-shadow: 0 14px 30px -14px rgba(39,34,27,.6); border: 5px solid #fff; }
+.affiches figcaption { font-family: var(--label); font-weight: 700; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); text-align: right; margin-top: 1.6rem; }
+.affiche-petite figcaption { display: none; }
+
+/* ---------- Équipe et pied ---------- */
+.equipe { background: var(--vert); color: #fff; padding: clamp(3rem, 7vw, 5rem) 0; text-align: center; }
+.equipe .etiquette { color: #DDEBA6; }
+.equipe .prenoms { font-family: var(--titre); font-size: clamp(1.6rem, 4vw, 2.6rem); line-height: 1.3; margin: 0 auto .8rem; max-width: 24ch; color: #fff; }
+.equipe p { margin: 0; color: #E6EFD6; }
+.pied { background: var(--vert-fonce); color: #C9D6B4; font-size: .92rem; padding: 1.75rem 0; }
+.pied .conteneur { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; align-items: center; }
+.pied strong { font-family: var(--label); font-weight: 800; letter-spacing: .22em; text-transform: uppercase; font-size: .74rem; color: #fff; }
+.pied p { margin: 0; }
+
+/* ---------- Apparition ---------- */
+.js .apparait { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .apparait.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .apparait { opacity: 1; transform: none; transition: none; }
+  .bouton:hover { transform: none; }
+}
+
+/* ---------- Écrans moyens et petits ---------- */
+@media (max-width: 980px) {
+  .nav { display: none; }
+  .langue { margin-left: auto; }
+  .problemes, .etapes { grid-template-columns: 1fr 1fr; }
+  .etapes::before { display: none; }
+  .chiffres { grid-template-columns: 1fr 1fr; }
+  .anneau { grid-column: 1 / -1; }
+  .chiffre:first-of-type { border-left: 0; padding-left: 0; }
+}
+@media (max-width: 760px) {
+  body { font-size: 1.06rem; }
+  .accueil .conteneur, .public .grille, .potagers .grille, .equipement, .participer .grille { grid-template-columns: 1fr; }
+  .medaillon { width: min(72%, 300px); order: -1; }
+  .pistes { grid-template-columns: 1fr; }
+  .ou { justify-self: center; }
+  .resultats { grid-template-columns: 1fr; gap: 1.1rem; }
+  .tableau thead { display: none; }
+  .tableau, .tableau tbody, .tableau tr, .tableau td { display: block; }
+  .tableau tr { padding: 1.2rem 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .tableau tr.total { border-bottom: 0; }
+  .tableau td { padding: 0; border: 0; }
+  .tableau .montant { text-align: left; margin-top: .4rem; }
+  .tableau tr.total td { padding-top: 0; }
+  .affiches { margin-top: 1rem; }
+  .affiche-grande img { width: min(80%, 330px); }
+  .affiches figcaption { padding-left: 135px; }
+}
+@media (max-width: 520px) {
+  .problemes, .etapes, .chiffres, .liste-coche { grid-template-columns: 1fr; }
+  .chiffre { border-left: 0; padding-left: 0; border-top: 1px solid rgba(39,34,27,.14); padding-top: 1.25rem; }
+  .chiffre:first-of-type { border-top: 1px solid rgba(39,34,27,.14); }
+  .anneau { flex-direction: column; align-items: flex-start; }
+  .marque span { font-size: 1.12rem; }
+  .entete .conteneur { gap: .75rem; }
+  .affiche-petite { width: 110px; }
+}
+</style>
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="marque" href="#accueil" aria-label="Soil &amp; Share">
+      <img src="assets/icon-180.png" alt="" width="42" height="42">
+      <span>Soil &amp; Share</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#constat" data-i18n="nav.constat">Le constat</a>
+      <a href="#solution" data-i18n="nav.solution">La solution</a>
+      <a href="#potagers" data-i18n="nav.potagers">Les potagers</a>
+      <a href="#budget" data-i18n="nav.budget">Budget</a>
+      <a href="#participer" data-i18n="nav.participer">Participer</a>
+    </nav>
+    <div class="langue" role="group" aria-label="Langue / Language">
+      <button type="button" data-langue="fr" aria-pressed="true">FR</button>
+      <button type="button" data-langue="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ ACCUEIL ============ -->
+<section class="accueil" id="accueil">
+  <div class="conteneur">
+    <div>
+      <p class="slogan">Black gold, green life</p>
+      <h1 data-i18n="hero.titre">Vos épluchures font pousser <em>des potagers.</em></h1>
+      <p class="intro" data-i18n="hero.intro">Soil &amp; Share crée des potagers ouverts à tous dans les quartiers de la métropole Aix-Marseille. Pour y arriver, nous apprenons aux élèves de 6<sup>e</sup> et à leurs familles à composter à la maison.</p>
+      <div class="actions">
+        <a class="bouton bouton-plein" href="#participer" data-i18n="hero.cta1">Participer</a>
+        <a class="bouton bouton-contour" href="#solution" data-i18n="hero.cta2">Découvrir le projet</a>
+      </div>
+      <p class="signature" data-i18n="hero.signature">Un projet imaginé par cinq élèves de 3<sup>e</sup>.</p>
+    </div>
+    <div class="medaillon">
+      <img src="assets/logo.png" width="720" height="720" alt="Logo Soil &amp; Share : trois flèches vertes en cercle autour d'une école, avec une pomme, une carotte et une orange" data-i18n-alt="hero.logo">
+    </div>
+  </div>
+  <svg class="courbe" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110V86Q720-58 1440 86v24z" fill="#FAF6EC"/></svg>
+</section>
+
+<!-- ============ LE CONSTAT ============ -->
+<section class="constat" id="constat">
+  <div class="conteneur">
+    <p class="etiquette apparait" data-i18n="constat.etiquette">01 · Le constat</p>
+    <p class="question apparait" data-i18n="constat.question">Que deviennent vos coquilles d'œuf, votre marc de café et vos épluchures une fois dans la poubelle&nbsp;?</p>
+    <p class="chapeau apparait" data-i18n="constat.reponse">Le plus souvent, rien de bon&nbsp;: ils sont transportés, puis brûlés ou enfouis avec le reste. Ils pourraient pourtant devenir une terre riche, celle que les jardiniers appellent «&nbsp;l'or noir&nbsp;».</p>
+
+    <ul class="problemes">
+      <li class="apparait" style="--c:#8DB80A">
+        <span class="num">01</span>
+        <h3 data-i18n="pb1.titre">Trop peu d'espaces verts</h3>
+        <p data-i18n="pb1.texte">Autour des grands immeubles, il manque des endroits où sortir, retrouver ses voisins, renouer avec la nature et décrocher des écrans.</p>
+      </li>
+      <li class="apparait" style="--c:#F47A0C">
+        <span class="num">02</span>
+        <h3 data-i18n="pb2.titre">De la nourriture gaspillée</h3>
+        <p data-i18n="pb2.texte">Des fruits et des légumes finissent à la poubelle, alors qu'ils pourraient nourrir le sol.</p>
+      </li>
+      <li class="apparait" style="--c:#E3271C">
+        <span class="num">03</span>
+        <h3 data-i18n="pb3.titre">De l'argent gaspillé</h3>
+        <p data-i18n="pb3.texte">En région Provence-Alpes-Côte d'Azur, gérer une tonne de déchets ménagers coûte en moyenne 353&nbsp;€, contre 266&nbsp;€ en France.</p>
+      </li>
+      <li class="apparait" style="--c:#62A5BC">
+        <span class="num">04</span>
+        <h3 data-i18n="pb4.titre">De la pollution</h3>
+        <p data-i18n="pb4.texte">Chaque sac en plus, ce sont des camions sur la route et des déchets à brûler ou à enfouir.</p>
+      </li>
+    </ul>
+
+    <div class="chiffres apparait">
+      <div class="anneau">
+        <svg viewBox="0 0 140 140" role="img" aria-label="63 % ne compostent pas, 37 % compostent" data-i18n-aria="stat.anneau.aria">
+          <circle cx="70" cy="70" r="54" fill="none" stroke="#8DB80A" stroke-width="20"/>
+          <circle cx="70" cy="70" r="54" fill="none" stroke="#3A2A1D" stroke-width="20" stroke-dasharray="213.75 339.29" transform="rotate(-90 70 70)"/>
+          <text x="70" y="79" text-anchor="middle" font-family="'Bree Serif', Georgia, serif" font-size="27" fill="#27221B" data-i18n="stat.anneau.nombre">63&nbsp;%</text>
+        </svg>
+        <div class="anneau-texte">
+          <strong data-i18n="stat.anneau.titre">des Français ne compostent pas encore.</strong>
+          <span data-i18n="stat.anneau.note">37&nbsp;% compostent, chez eux ou dans un composteur partagé.</span>
+        </div>
+      </div>
+      <div class="chiffre">
+        <div class="gros">1/3</div>
+        <strong data-i18n="stat.tiers">de notre poubelle pourrait aller directement au compost.</strong>
+      </div>
+      <div class="chiffre">
+        <div class="gros">150&nbsp;kg</div>
+        <strong data-i18n="stat.kg">de déchets organiques par foyer et par an.</strong>
+      </div>
+    </div>
+    <p class="sources" data-i18n="constat.sources">Sources&nbsp;: ADEME (part des déchets organiques), Métropole Aix-Marseille-Provence (150&nbsp;kg), Observatoire régional des déchets (coûts de gestion).</p>
+  </div>
+</section>
+
+<!-- ============ POUR QUI ============ -->
+<section class="public" id="pour-qui">
+  <div class="conteneur grille">
+    <div class="apparait">
+      <p class="etiquette" data-i18n="public.etiquette">02 · Pour qui</p>
+      <h2 class="titre-section" data-i18n="public.titre">Les jeunes, et les quartiers autour de nous.</h2>
+    </div>
+    <div class="duo">
+      <article class="apparait">
+        <div class="pastille" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 44V22" stroke="#4F8A00" stroke-width="4" stroke-linecap="round"/><path d="M24 26C13 26 8 18 9 9c9 0 15 7 15 17z" fill="#8DB80A"/><path d="M24 20c0-8 5-13 14-13 1 8-4 14-14 13z" fill="#4F8A00"/></svg>
+        </div>
+        <div>
+          <h3 data-i18n="public.jeunes.titre">Les jeunes</h3>
+          <p data-i18n="public.jeunes.texte">Ce sont les adultes de demain. Beaucoup ne savent pas encore ce que deviennent leurs déchets&nbsp;: en parler au collège, c'est faire entrer le sujet dans chaque famille.</p>
+        </div>
+      </article>
+      <article class="apparait">
+        <div class="pastille" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect x="7" y="16" width="14" height="26" fill="#F3C97C"/><rect x="23" y="8" width="18" height="34" fill="#E9B45A"/><g fill="#62A5BC"><rect x="10" y="20" width="3.5" height="4"/><rect x="15" y="20" width="3.5" height="4"/><rect x="10" y="28" width="3.5" height="4"/><rect x="15" y="28" width="3.5" height="4"/><rect x="27" y="13" width="4" height="4.5"/><rect x="34" y="13" width="4" height="4.5"/><rect x="27" y="21" width="4" height="4.5"/><rect x="34" y="21" width="4" height="4.5"/><rect x="27" y="29" width="4" height="4.5"/><rect x="34" y="29" width="4" height="4.5"/></g><rect x="4" y="41" width="40" height="3" rx="1.5" fill="#8DB80A"/></svg>
+        </div>
+        <div>
+          <h3 data-i18n="public.habitants.titre">Les habitants</h3>
+          <p data-i18n="public.habitants.texte">En priorité ceux qui n'ont ni jardin ni beaucoup de moyens. Le potager leur offre un lieu pour être dehors, partager un moment et se sentir mieux.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOTRE SOLUTION ============ -->
+<section class="solution" id="solution">
+  <div class="conteneur">
+    <p class="etiquette apparait" data-i18n="solution.etiquette">03 · Notre solution</p>
+    <h2 class="titre-section apparait" data-i18n="solution.titre">Quatre étapes, du collège au potager.</h2>
+
+    <ol class="etapes">
+      <li class="apparait">
+        <div class="vignette"><b>1</b>
+          <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="18" y="48" width="60" height="30" fill="#F3C97C"/><rect x="35" y="34" width="26" height="44" fill="#F3C97C"/><path d="M30 37 48 22l18 15z" fill="#E3271C" stroke="#E3271C" stroke-width="4" stroke-linejoin="round"/><path d="M14 50l6-9h15v9zM82 50l-6-9H61v9z" fill="#E3271C" stroke="#E3271C" stroke-width="3" stroke-linejoin="round"/><path d="M42 78V63a6 6 0 0 1 12 0v15z" fill="#62A5BC"/><g fill="#62A5BC"><rect x="22" y="57" width="4.5" height="9"/><rect x="28" y="57" width="4.5" height="9"/><rect x="63.500" y="57" width="4.5" height="9"/><rect x="69.500" y="57" width="4.5" height="9"/></g></svg>
+        </div>
+        <h3 data-i18n="etape1.titre">Présenter le projet en classe</h3>
+        <p data-i18n="etape1.texte">Nous passons dans les classes de 6<sup>e</sup> pour expliquer le compost et ce qu'il change. Chaque élève repart avec un document pour ses parents.</p>
+      </li>
+      <li class="apparait">
+        <div class="vignette"><b>2</b>
+          <svg viewBox="0 0 96 96" aria-hidden="true"><path d="M30 40h40l-5 38a5 5 0 0 1-5 4H40a5 5 0 0 1-5-4z" fill="#4E843A"/><rect x="26" y="32" width="48" height="10" rx="5" fill="#2B4A21"/><rect x="43" y="25" width="14" height="9" rx="4.500" fill="#2B4A21"/><path d="M50 72c-9-4-9-16 0-21 9 5 9 17 0 21z" fill="#8DB80A"/><path d="M50 72V58" stroke="#2B4A21" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="72" r="9" fill="#E3271C"/><path d="M17 63c0-4 2-6 5-7" stroke="#8A4B2B" stroke-width="2.500" stroke-linecap="round" fill="none"/><path d="M17 61c-5 1-8-1-9-4 4-2 8 0 9 4z" fill="#4F8A00"/></svg>
+        </div>
+        <h3 data-i18n="etape2.titre">Distribuer les composteurs</h3>
+        <p data-i18n="etape2.texte">Chaque famille qui participe reçoit un petit composteur, pensé pour un appartement ou un balcon. Plus besoin d'aller jusqu'au composteur collectif.</p>
+      </li>
+      <li class="apparait">
+        <div class="vignette"><b>3</b>
+          <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="18" y="76" width="7" height="10" fill="#A86F35"/><rect x="71" y="76" width="7" height="10" fill="#A86F35"/><rect x="12" y="54" width="72" height="25" rx="3" fill="#C98B4A"/><path d="M12 66.500h72" stroke="#A86F35" stroke-width="2"/><rect x="16" y="49" width="64" height="9" rx="4.500" fill="#3A2A1D"/><g stroke="#4F8A00" stroke-width="3" stroke-linecap="round"><path d="M30 51V38M48 51V28M66 51V38"/></g><g fill="#8DB80A"><path d="M30 42c-7 0-10-5-9-10 6 0 9 4 9 10zM48 33c-8 0-11-6-10-12 7 0 10 5 10 12zM66 42c-7 0-10-5-9-10 6 0 9 4 9 10z"/></g><g fill="#4F8A00"><path d="M30 42c7 0 10-5 9-10-6 0-9 4-9 10zM48 33c8 0 11-6 10-12-7 0-10 5-10 12zM66 42c7 0 10-5 9-10-6 0-9 4-9 10z"/></g></svg>
+        </div>
+        <h3 data-i18n="etape3.titre">Créer les potagers publics</h3>
+        <p data-i18n="etape3.texte">Avec l'argent récolté, nous installons des potagers en bacs surélevés dans les quartiers. Le compost des familles vient nourrir la terre.</p>
+      </li>
+      <li class="apparait">
+        <div class="vignette"><b>4</b>
+          <svg viewBox="0 0 96 96" aria-hidden="true"><g transform="rotate(38 40 50)"><path d="M40 30c-3-9-9-9-10-16M40 30c0-10 0-13 0-20M40 30c3-9 9-9 10-16" stroke="#4F8A00" stroke-width="5.500" stroke-linecap="round" fill="none"/><path d="M30 33q10-9 20 0l-7.500 44q-2.500 4-5 0z" fill="#F47A0C"/><path d="M35 42h7M37 52h6M38 62h4" stroke="#D9620A" stroke-width="2" stroke-linecap="round"/></g><circle cx="66" cy="66" r="16" fill="#E3271C"/><path d="M66 51c0-5 2-8 6-9" stroke="#8A4B2B" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M66 49c-7 2-11-1-13-5 6-3 11-1 13 5z" fill="#4F8A00"/></svg>
+        </div>
+        <h3 data-i18n="etape4.titre">Profiter du jardin et des récoltes</h3>
+        <p data-i18n="etape4.texte">Les habitants jardinent ensemble, à tour de rôle, et partagent ce qu'ils récoltent.</p>
+      </li>
+    </ol>
+
+    <div class="aparte apparait">
+      <strong data-i18n="aparte.titre">Et pendant les cours&nbsp;?</strong>
+      <p data-i18n="aparte.texte">Nous proposons une initiation à la permaculture en EMC, avec des fiches prêtes à l'emploi pour les professeurs. Les élèves deviennent les ambassadeurs du compost à la maison.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LES POTAGERS ============ -->
+<section class="potagers" id="potagers">
+  <div class="conteneur">
+    <div class="grille">
+      <div class="apparait">
+        <p class="etiquette" data-i18n="potagers.etiquette">04 · Les potagers partagés</p>
+        <h2 class="titre-section" data-i18n="potagers.titre">Un coin de terre pour tout le quartier.</h2>
+        <p data-i18n="potagers.p1">Le potager est le cœur du projet. C'est un lieu public&nbsp;: on y vient pour jardiner, mais aussi pour souffler, discuter et regarder pousser quelque chose.</p>
+        <p data-i18n="potagers.p2">Tout est cultivé en bacs surélevés, pour tenir les rats et les autres animaux à distance. Chaque semaine, les rôles tournent entre les habitants.</p>
+        <ul class="roles">
+          <li data-i18n="role.1">Arrosage</li>
+          <li data-i18n="role.2">Compost</li>
+          <li data-i18n="role.3">Semis</li>
+          <li data-i18n="role.4">Récolte</li>
+        </ul>
+      </div>
+      <div class="dessin apparait">
+        <svg viewBox="0 0 480 480" role="img" aria-label="Dessin d'un potager de quartier : bacs surélevés, abri à outils et cuve d'eau de pluie au pied des immeubles" data-i18n-aria="potagers.dessin">
+          <defs><clipPath id="rond"><circle cx="240" cy="240" r="240"/></clipPath></defs>
+          <g clip-path="url(#rond)">
+            <rect width="480" height="480" fill="#F6F1DE"/>
+            <circle cx="372" cy="112" r="36" fill="#F9A63A"/>
+            <g fill="#E3DBC2">
+              <rect x="34" y="150" width="76" height="160"/>
+              <rect x="120" y="104" width="64" height="206"/>
+              <rect x="196" y="176" width="70" height="134"/>
+            </g>
+            <g fill="#F6F1DE">
+              <rect x="46" y="166" width="12" height="14"/><rect x="66" y="166" width="12" height="14"/><rect x="86" y="166" width="12" height="14"/>
+              <rect x="46" y="192" width="12" height="14"/><rect x="66" y="192" width="12" height="14"/><rect x="86" y="192" width="12" height="14"/>
+              <rect x="46" y="218" width="12" height="14"/><rect x="66" y="218" width="12" height="14"/><rect x="86" y="218" width="12" height="14"/>
+              <rect x="132" y="120" width="12" height="14"/><rect x="158" y="120" width="12" height="14"/>
+              <rect x="132" y="148" width="12" height="14"/><rect x="158" y="148" width="12" height="14"/>
+              <rect x="132" y="176" width="12" height="14"/><rect x="158" y="176" width="12" height="14"/>
+              <rect x="132" y="204" width="12" height="14"/><rect x="158" y="204" width="12" height="14"/>
+              <rect x="208" y="192" width="12" height="14"/><rect x="240" y="192" width="12" height="14"/>
+              <rect x="208" y="220" width="12" height="14"/><rect x="240" y="220" width="12" height="14"/>
+            </g>
+            <path d="M0 292q240-46 480 0v188H0z" fill="#8DB80A"/>
+            <path d="M0 372q240-34 480 0v108H0z" fill="#7CA607"/>
+            <!-- abri et cuve -->
+            <rect x="318" y="238" width="72" height="62" fill="#F3C97C"/>
+            <path d="M308 241l46-32 46 32z" fill="#E3271C" stroke="#E3271C" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="344" y="262" width="20" height="38" fill="#62A5BC"/>
+            <rect x="398" y="256" width="34" height="46" rx="9" fill="#62A5BC"/>
+            <rect x="404" y="250" width="22" height="8" rx="4" fill="#4E8AA0"/>
+            <!-- bac arrière -->
+            <rect x="92" y="296" width="150" height="34" rx="4" fill="#C98B4A"/>
+            <path d="M92 313h150" stroke="#A86F35" stroke-width="2.500"/>
+            <rect x="98" y="289" width="138" height="11" rx="5.500" fill="#3A2A1D"/>
+            <g fill="#4F8A00"><circle cx="122" cy="282" r="12"/><circle cx="160" cy="280" r="14"/><circle cx="200" cy="282" r="12"/></g>
+            <g fill="#A9CF2F"><circle cx="122" cy="283" r="6"/><circle cx="160" cy="281" r="7"/><circle cx="200" cy="283" r="6"/></g>
+            <!-- bac avant gauche -->
+            <rect x="52" y="392" width="12" height="20" fill="#A86F35"/><rect x="226" y="392" width="12" height="20" fill="#A86F35"/>
+            <rect x="40" y="350" width="210" height="48" rx="5" fill="#C98B4A"/>
+            <path d="M40 374h210" stroke="#A86F35" stroke-width="3"/>
+            <rect x="48" y="341" width="194" height="14" rx="7" fill="#3A2A1D"/>
+            <g stroke="#D9B46A" stroke-width="4" stroke-linecap="round"><path d="M84 344v-66M132 344v-58"/></g>
+            <g fill="#4F8A00"><circle cx="84" cy="318" r="17"/><circle cx="76" cy="298" r="13"/><circle cx="92" cy="292" r="12"/><circle cx="132" cy="320" r="16"/><circle cx="138" cy="302" r="12"/></g>
+            <g fill="#E3271C"><circle cx="76" cy="312" r="5.500"/><circle cx="93" cy="302" r="5.500"/><circle cx="86" cy="328" r="5"/><circle cx="128" cy="310" r="5.500"/><circle cx="140" cy="326" r="5"/></g>
+            <g stroke="#4F8A00" stroke-width="4.500" stroke-linecap="round" fill="none"><path d="M178 342c-2-10-7-12-9-19M178 342c0-11 0-15 0-23M178 342c2-10 7-12 9-19M214 342c-2-10-7-12-9-19M214 342c0-11 0-15 0-23M214 342c2-10 7-12 9-19"/></g>
+            <g fill="#F47A0C"><ellipse cx="178" cy="343" rx="6" ry="4"/><ellipse cx="214" cy="343" rx="6" ry="4"/></g>
+            <!-- bac avant droit -->
+            <rect x="290" y="408" width="12" height="20" fill="#A86F35"/><rect x="424" y="408" width="12" height="20" fill="#A86F35"/>
+            <rect x="278" y="368" width="170" height="46" rx="5" fill="#C98B4A"/>
+            <path d="M278 391h170" stroke="#A86F35" stroke-width="3"/>
+            <rect x="286" y="359" width="154" height="14" rx="7" fill="#3A2A1D"/>
+            <g stroke="#4F8A00" stroke-width="3.500" stroke-linecap="round"><path d="M312 361v-18M352 361v-26M392 361v-18M424 361v-12"/></g>
+            <g fill="#8DB80A"><path d="M312 349c-9 0-13-6-12-13 8 0 12 5 12 13zM352 342c-10 0-14-7-13-15 9 0 13 6 13 15zM392 349c-9 0-13-6-12-13 8 0 12 5 12 13zM424 353c-7 0-10-5-9-10 6 0 9 4 9 10z"/></g>
+            <g fill="#4F8A00"><path d="M312 349c9 0 13-6 12-13-8 0-12 5-12 13zM352 342c10 0 14-7 13-15-9 0-13 6-13 15zM392 349c9 0 13-6 12-13-8 0-12 5-12 13zM424 353c7 0 10-5 9-10-6 0-9 4-9 10z"/></g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="equipement">
+      <div class="apparait">
+        <h3 data-i18n="equip.titre">Dans chaque potager</h3>
+        <ul class="liste-coche">
+          <li data-i18n="equip.1">Analyse du sol</li>
+          <li data-i18n="equip.2">Clôture</li>
+          <li data-i18n="equip.3">Bacs surélevés</li>
+          <li data-i18n="equip.4">Cuve d'eau de pluie</li>
+          <li data-i18n="equip.5">Abri à outils</li>
+          <li data-i18n="equip.6">Terre végétale</li>
+        </ul>
+      </div>
+      <div class="resultats apparait">
+        <div><strong data-i18n="res.1n">20</strong><span data-i18n="res.1t">quartiers visés dans la métropole</span></div>
+        <div><strong data-i18n="res.2n">50 à 150&nbsp;kg</strong><span data-i18n="res.2t">de légumes par an pour un potager familial bien nourri</span></div>
+        <div><strong data-i18n="res.3n">150 à 400&nbsp;€</strong><span data-i18n="res.3t">d'économies par an sur les courses</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUDGET ============ -->
+<section class="budget" id="budget">
+  <div class="conteneur">
+    <p class="etiquette apparait" data-i18n="budget.etiquette">05 · Budget</p>
+    <h2 class="titre-section apparait" data-i18n="budget.titre">Ce que coûte le projet.</h2>
+    <p class="chapeau apparait" data-i18n="budget.chapeau">Deux postes seulement&nbsp;: les composteurs pour les familles, et la création des potagers dans les quartiers.</p>
+
+    <table class="tableau apparait">
+      <thead>
+        <tr>
+          <th data-i18n="budget.col1">Poste</th>
+          <th data-i18n="budget.col2">Détail</th>
+          <th data-i18n="budget.col3">Montant</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-i18n="budget.l1a">Composteurs</td>
+          <td data-i18n="budget.l1b">1&#8239;000 composteurs pour 1&#8239;000 familles</td>
+          <td class="montant" data-i18n="budget.l1c">45&#8239;000&nbsp;€</td>
+        </tr>
+        <tr>
+          <td data-i18n="budget.l2a">Potagers publics</td>
+          <td data-i18n="budget.l2b">20 quartiers, environ 10&#8239;000&nbsp;€ par site</td>
+          <td class="montant" data-i18n="budget.l2c">200&#8239;000&nbsp;€</td>
+        </tr>
+        <tr class="total">
+          <td data-i18n="budget.l3a">Total</td>
+          <td data-i18n="budget.l3b">Investissement de départ</td>
+          <td class="montant" data-i18n="budget.l3c">245&#8239;000&nbsp;€</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="precision apparait" data-i18n="budget.precision">Il s'agit de l'hypothèse haute. Avec un petit composteur d'appartement à 12&nbsp;€, le premier poste descend à 12&#8239;000&nbsp;€ et le total à 212&#8239;000&nbsp;€.</p>
+  </div>
+</section>
+
+<!-- ============ FINANCEMENT (bloc indépendant : peut être retiré ou remplacé sans toucher au reste) ============ -->
+<section class="financement" id="financement">
+  <div class="conteneur">
+    <p class="etiquette apparait" data-i18n="fin.etiquette">06 · Financement</p>
+    <span class="debat apparait" data-i18n="fin.debat">Débat en cours</span>
+    <h2 class="titre-section apparait" data-i18n="fin.titre">Deux pistes, et un débat dans l'équipe.</h2>
+    <p class="chapeau apparait" data-i18n="fin.chapeau">Nous ne sommes pas toutes d'accord sur la façon de financer Soil &amp; Share. Plutôt que de le cacher, nous présentons les deux idées.</p>
+
+    <div class="pistes">
+      <article class="piste apparait" style="--c:#F47A0C">
+        <span class="lettre" data-i18n="fin.a.lettre">Piste A</span>
+        <h3 data-i18n="fin.a.titre">La vente solidaire</h3>
+        <p data-i18n="fin.a.texte">Nous achetons chaque composteur 12&nbsp;€ et nous le revendons 15&nbsp;€ aux familles. La marge sert à créer les potagers.</p>
+        <ul class="pesee">
+          <li class="plus" data-i18n="fin.a.plus1">L'association reste indépendante.</li>
+          <li class="plus" data-i18n="fin.a.plus2">Chaque famille sait à quoi sert son achat.</li>
+          <li class="moins" data-i18n="fin.a.moins1">Il faut convaincre les familles une par une.</li>
+        </ul>
+        <p class="cle"><span data-i18n="fin.a.cle">3&nbsp;€ par composteur vendu</span><small data-i18n="fin.a.clenote">soit 3&#8239;000&nbsp;€ pour 1&#8239;000 familles</small></p>
+      </article>
+      <span class="ou" data-i18n="fin.ou">ou</span>
+      <article class="piste apparait" style="--c:#62A5BC">
+        <span class="lettre" data-i18n="fin.b.lettre">Piste B</span>
+        <h3 data-i18n="fin.b.titre">Le partenariat avec la Métropole</h3>
+        <p data-i18n="fin.b.texte">La Métropole Aix-Marseille-Provence propose déjà des composteurs à 10&nbsp;€ et veut réduire les déchets à la source. Nous lui demandons une subvention&nbsp;: les familles ne paient plus que 3 ou 4&nbsp;€, et les potagers sont financés.</p>
+        <ul class="pesee">
+          <li class="plus" data-i18n="fin.b.plus1">Le composteur devient accessible à tous.</li>
+          <li class="plus" data-i18n="fin.b.plus2">Moins de déchets à traiter pour la collectivité.</li>
+          <li class="moins" data-i18n="fin.b.moins1">Un dossier à défendre chaque année, sans garantie.</li>
+        </ul>
+        <p class="cle"><span data-i18n="fin.b.cle">Jusqu'à 52&#8239;950&nbsp;€ évités par an</span><small data-i18n="fin.b.clenote">notre estimation&nbsp;: 1&#8239;000 foyers × 150&nbsp;kg × 353&nbsp;€ la tonne</small></p>
+      </article>
+    </div>
+    <p class="conclusion apparait" data-i18n="fin.conclusion">Le choix n'est pas encore fait. Et vous, quelle piste choisiriez-vous&nbsp;?</p>
+  </div>
+</section>
+<!-- ============ FIN DU BLOC FINANCEMENT ============ -->
+
+<!-- ============ PARTICIPER ============ -->
+<section class="participer" id="participer">
+  <div class="conteneur grille">
+    <div>
+      <p class="etiquette apparait" data-i18n="part.etiquette">07 · Participer</p>
+      <h2 class="titre-section apparait" data-i18n="part.titre">Un composteur chez vous, un potager près de chez vous.</h2>
+      <p class="chapeau apparait" data-i18n="part.chapeau">Réservez votre composteur ou proposez votre aide pour le potager de votre quartier.</p>
+
+      <form class="formulaire apparait" id="formulaire" novalidate>
+        <div class="champ">
+          <label for="nom" data-i18n="form.nom">Prénom et nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+        </div>
+        <div class="champ">
+          <label for="courriel" data-i18n="form.courriel">Adresse e-mail</label>
+          <input id="courriel" name="courriel" type="email" autocomplete="email" required>
+        </div>
+        <div class="champ">
+          <label for="quartier" data-i18n="form.quartier">Ville ou quartier</label>
+          <input id="quartier" name="quartier" type="text">
+        </div>
+        <fieldset class="choix">
+          <legend data-i18n="form.souhait">Je souhaite</legend>
+          <label><input type="checkbox" name="souhait" value="composteur" checked> <span data-i18n="form.c1">réserver un composteur</span></label>
+          <label><input type="checkbox" name="souhait" value="potager"> <span data-i18n="form.c2">aider au potager de mon quartier</span></label>
+          <label><input type="checkbox" name="souhait" value="nouvelles"> <span data-i18n="form.c3">recevoir des nouvelles du projet</span></label>
+        </fieldset>
+        <button class="bouton bouton-vert" type="submit" data-i18n="form.envoyer">Envoyer ma demande</button>
+        <p class="mention" data-i18n="form.mention">Site de démonstration&nbsp;: aucun paiement, aucune donnée enregistrée.</p>
+      </form>
+
+      <div class="merci" id="merci" hidden tabindex="-1">
+        <h3><span data-i18n="merci.titre">Merci</span><span id="merci-nom"></span><span data-i18n="merci.ponct">&nbsp;!</span></h3>
+        <p data-i18n="merci.texte">Votre demande est bien notée. Ce site est une démonstration réalisée pour un projet de classe&nbsp;: rien n'a été envoyé ni enregistré.</p>
+      </div>
+    </div>
+
+    <div class="affiches apparait">
+      <figure class="affiche-grande">
+        <img src="assets/affiche.jpg" width="1400" height="1980" loading="lazy" alt="Affiche Soil and Share : le logo sur fond blanc entre deux bandes vertes, avec le slogan Black gold, green life" data-i18n-alt="part.affiche.alt">
+        <figcaption data-i18n="part.affiche">Notre affiche et notre flyer</figcaption>
+      </figure>
+      <figure class="affiche-petite">
+        <img src="assets/flyer.png" width="235" height="339" loading="lazy" alt="Flyer Soil and Share : un grand arbre vert sur fond orangé" data-i18n-alt="part.flyer.alt">
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ ÉQUIPE ============ -->
+<section class="equipe" id="equipe">
+  <div class="conteneur">
+    <p class="etiquette" data-i18n="equipe.etiquette">L'équipe</p>
+    <p class="prenoms" data-i18n="equipe.prenoms">Anouk, Pandora, Clara, Celeste et Sylvie</p>
+    <p data-i18n="equipe.texte">Cinq élèves de 3<sup>e</sup>, une idée&nbsp;: transformer nos déchets en jardins.</p>
+  </div>
+</section>
+
+<footer class="pied">
+  <div class="conteneur">
+    <strong>Soil &amp; Share · Black gold, green life</strong>
+    <p data-i18n="pied.texte">Projet réalisé en classe d'anglais, décembre 2026. Les réservations sont simulées.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var EN = {
+    'nav.constat': 'The problem',
+    'nav.solution': 'Our solution',
+    'nav.potagers': 'The gardens',
+    'nav.budget': 'Budget',
+    'nav.participer': 'Get involved',
+
+    'hero.titre': 'Your kitchen scraps grow <em>gardens.</em>',
+    'hero.intro': 'Soil &amp; Share creates gardens open to everyone in the neighbourhoods of the Aix-Marseille area. To get there, we teach Year 7 students (6<sup>e</sup>) and their families to compost at home.',
+    'hero.cta1': 'Get involved',
+    'hero.cta2': 'See how it works',
+    'hero.signature': 'A project designed by five Year 10 students (3<sup>e</sup>).',
+    'hero.logo': 'Soil & Share logo: three green arrows in a circle around a school, with an apple, a carrot and an orange',
+
+    'constat.etiquette': '01 · The problem',
+    'constat.question': 'What happens to your eggshells, coffee grounds and other organic waste after you put them in the bin?',
+    'constat.reponse': 'Most of the time, nothing good: they are collected, then burned or buried with everything else. Yet they could become rich soil, the kind gardeners call “black gold”.',
+    'pb1.titre': 'Too few green spaces',
+    'pb1.texte': 'Around big apartment blocks, people lack places to go outdoors, see their neighbours, reconnect with nature and switch off from screens.',
+    'pb2.titre': 'Wasted food',
+    'pb2.texte': 'Fruit and vegetables end up in the bin, when they could be feeding the soil.',
+    'pb3.titre': 'Wasted money',
+    'pb3.texte': 'In the Provence-Alpes-Côte d’Azur region, handling one tonne of household waste costs €353 on average, compared with €266 across France.',
+    'pb4.titre': 'Pollution',
+    'pb4.texte': 'Every extra bag means more lorries on the road and more waste to burn or bury.',
+    'stat.anneau.aria': '63% do not compost, 37% compost',
+    'stat.anneau.nombre': '63%',
+    'stat.anneau.titre': 'of French residents do not compost yet.',
+    'stat.anneau.note': '37% compost, at home or in a shared composter.',
+    'stat.tiers': 'of our household bin could go straight into a composter.',
+    'stat.kg': 'of organic waste per household, every year.',
+    'constat.sources': 'Sources: ADEME (share of organic waste), Aix-Marseille-Provence Metropolis (150 kg), Regional Waste Observatory (handling costs).',
+
+    'public.etiquette': '02 · Who it concerns',
+    'public.titre': 'Young people, and the communities around us.',
+    'public.jeunes.titre': 'Youth',
+    'public.jeunes.texte': 'They are the adults of tomorrow. Many do not know yet what happens to their waste: talking about it at school brings the subject into every home.',
+    'public.habitants.titre': 'Community',
+    'public.habitants.texte': 'First of all, people who have no garden and not much money. The garden gives them a place to be outside, share a moment together and feel better.',
+
+    'solution.etiquette': '03 · Our solution',
+    'solution.titre': 'Four steps, from the classroom to the garden.',
+    'etape1.titre': 'Present the project in class',
+    'etape1.texte': 'We visit Year 7 classes to explain composting and the difference it makes. Every student takes a leaflet home to their parents.',
+    'etape2.titre': 'Hand out the composters',
+    'etape2.texte': 'Each family that takes part receives a small composter, designed for a flat or a balcony. No more trips to the big community composter.',
+    'etape3.titre': 'Create the public gardens',
+    'etape3.texte': 'With the money raised, we build gardens with raised beds in the neighbourhoods. The families’ compost feeds the soil.',
+    'etape4.titre': 'Enjoy the garden and the harvest',
+    'etape4.texte': 'Residents garden together, taking turns, and share what they grow.',
+    'aparte.titre': 'And during lessons?',
+    'aparte.texte': 'We suggest an introduction to permaculture in civics class (EMC), with ready-to-use lesson sheets for teachers. Students become compost ambassadors at home.',
+
+    'potagers.etiquette': '04 · The shared gardens',
+    'potagers.titre': 'A patch of soil for the whole neighbourhood.',
+    'potagers.p1': 'The garden is the heart of the project. It is a public place: you come to grow things, but also to take a breath, have a chat and watch something grow.',
+    'potagers.p2': 'Everything grows in raised beds, to keep rats and other animals out. Every week, the roles rotate among residents.',
+    'potagers.dessin': 'Drawing of a neighbourhood garden: raised beds, a tool shed and a rainwater tank at the foot of apartment blocks',
+    'role.1': 'Watering',
+    'role.2': 'Compost',
+    'role.3': 'Sowing',
+    'role.4': 'Harvest',
+    'equip.titre': 'In every garden',
+    'equip.1': 'Soil testing',
+    'equip.2': 'Fencing',
+    'equip.3': 'Raised beds',
+    'equip.4': 'Rainwater tank',
+    'equip.5': 'Tool shed',
+    'equip.6': 'Topsoil',
+    'res.1n': '20',
+    'res.1t': 'neighbourhoods targeted across the area',
+    'res.2n': '50–150 kg',
+    'res.2t': 'of vegetables a year from a well-fed family plot',
+    'res.3n': '€150–400',
+    'res.3t': 'saved on food shopping every year',
+
+    'budget.etiquette': '05 · Budget',
+    'budget.titre': 'What the project costs.',
+    'budget.chapeau': 'Only two items: composters for the families, and building the gardens in the neighbourhoods.',
+    'budget.col1': 'Item',
+    'budget.col2': 'Details',
+    'budget.col3': 'Amount',
+    'budget.l1a': 'Composters',
+    'budget.l1b': '1,000 composters for 1,000 families',
+    'budget.l1c': '€45,000',
+    'budget.l2a': 'Public gardens',
+    'budget.l2b': '20 neighbourhoods, about €10,000 per site',
+    'budget.l2c': '€200,000',
+    'budget.l3a': 'Total',
+    'budget.l3b': 'Start-up investment',
+    'budget.l3c': '€245,000',
+    'budget.precision': 'This is the upper estimate. With a small indoor composter at €12, the first item falls to €12,000 and the total to €212,000.',
+
+    'fin.etiquette': '06 · Funding',
+    'fin.debat': 'Still under discussion',
+    'fin.titre': 'Two options, and a debate within the team.',
+    'fin.chapeau': 'We do not all agree on how to fund Soil &amp; Share. Rather than hide it, we are presenting both ideas.',
+    'fin.a.lettre': 'Option A',
+    'fin.a.titre': 'Selling for the cause',
+    'fin.a.texte': 'We buy each composter for €12 and sell it to families for €15. The margin pays for the gardens.',
+    'fin.a.plus1': 'The association stays independent.',
+    'fin.a.plus2': 'Every family knows what its purchase is for.',
+    'fin.a.moins1': 'Families have to be convinced one by one.',
+    'fin.a.cle': '€3 for every composter sold',
+    'fin.a.clenote': 'that is €3,000 for 1,000 families',
+    'fin.ou': 'or',
+    'fin.b.lettre': 'Option B',
+    'fin.b.titre': 'A partnership with the Metropolis',
+    'fin.b.texte': 'The Aix-Marseille-Provence Metropolis already offers composters for €10 and wants to cut waste at the source. We ask it for a grant: families pay only €3 or €4, and the gardens are funded.',
+    'fin.b.plus1': 'The composter becomes affordable for everyone.',
+    'fin.b.plus2': 'Less waste for the local authority to handle.',
+    'fin.b.moins1': 'An application to defend every year, with no guarantee.',
+    'fin.b.cle': 'Up to €52,950 saved each year',
+    'fin.b.clenote': 'our estimate: 1,000 households × 150 kg × €353 per tonne',
+    'fin.conclusion': 'The choice has not been made yet. Which option would you pick?',
+
+    'part.etiquette': '07 · Get involved',
+    'part.titre': 'A composter at home, a garden near your home.',
+    'part.chapeau': 'Reserve your composter or offer to help in your neighbourhood garden.',
+    'form.nom': 'First and last name',
+    'form.courriel': 'Email address',
+    'form.quartier': 'Town or neighbourhood',
+    'form.souhait': 'I would like to',
+    'form.c1': 'reserve a composter',
+    'form.c2': 'help in my neighbourhood garden',
+    'form.c3': 'receive news about the project',
+    'form.envoyer': 'Send my request',
+    'form.mention': 'Demonstration site: no payment, no data stored.',
+    'merci.titre': 'Thank you',
+    'merci.ponct': '!',
+    'merci.texte': 'Your request has been noted. This site is a demonstration made for a class project: nothing has been sent or stored.',
+    'part.affiche': 'Our poster and our flyer',
+    'part.affiche.alt': 'Soil and Share poster: the logo on a white background between two green bands, with the slogan Black gold, green life',
+    'part.flyer.alt': 'Soil and Share flyer: a large green tree on an orange background',
+
+    'equipe.etiquette': 'The team',
+    'equipe.prenoms': 'Anouk, Pandora, Clara, Celeste and Sylvie',
+    'equipe.texte': 'Five Year 10 students (3<sup>e</sup>), one idea: turning our waste into gardens.',
+    'pied.texte': 'A project made in English class, December 2026. Reservations are simulated.'
+  };
+  var TITRES = {
+    fr: 'Soil & Share · Des potagers partagés, nourris par le compost',
+    en: 'Soil & Share · Shared gardens, fed by compost'
+  };
+
+  var FR = {};
+  var textes = document.querySelectorAll('[data-i18n]');
+  var alts = document.querySelectorAll('[data-i18n-alt]');
+  var arias = document.querySelectorAll('[data-i18n-aria]');
+  textes.forEach(function (el) { FR[el.dataset.i18n] = el.innerHTML; });
+  alts.forEach(function (el) { FR[el.dataset.i18nAlt] = el.getAttribute('alt'); });
+  arias.forEach(function (el) { FR[el.dataset.i18nAria] = el.getAttribute('aria-label'); });
+
+  function appliquer(langue) {
+    var dico = langue === 'en' ? EN : FR;
+    textes.forEach(function (el) { var t = dico[el.dataset.i18n]; if (t !== undefined) el.innerHTML = t; });
+    alts.forEach(function (el) { var t = dico[el.dataset.i18nAlt]; if (t !== undefined) el.setAttribute('alt', t); });
+    arias.forEach(function (el) { var t = dico[el.dataset.i18nAria]; if (t !== undefined) el.setAttribute('aria-label', t); });
+    document.documentElement.lang = langue;
+    document.title = TITRES[langue];
+    document.querySelectorAll('[data-langue]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.langue === langue));
+    });
+    try { localStorage.setItem('soilshare-langue', langue); } catch (e) {}
+  }
+
+  var demande = (new URLSearchParams(location.search).get('lang') || location.hash.replace('#', '')).toLowerCase();
+  var memoire = null;
+  try { memoire = localStorage.getItem('soilshare-langue'); } catch (e) {}
+  var depart = (demande === 'en' || demande === 'fr') ? demande : (memoire === 'en' ? 'en' : 'fr');
+  if (depart === 'en') appliquer('en');
+
+  document.querySelectorAll('[data-langue]').forEach(function (b) {
+    b.addEventListener('click', function () { appliquer(b.dataset.langue); });
+  });
+
+  // Formulaire de démonstration : rien n'est envoyé.
+  var formulaire = document.getElementById('formulaire');
+  var merci = document.getElementById('merci');
+  formulaire.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!formulaire.checkValidity()) { formulaire.reportValidity(); return; }
+    var prenom = formulaire.nom.value.trim().split(/\s+/)[0] || '';
+    document.getElementById('merci-nom').textContent = prenom ? ', ' + prenom : '';
+    formulaire.hidden = true;
+    merci.hidden = false;
+    merci.focus();
+  });
+
+  // Apparition douce au défilement.
+  var blocs = document.querySelectorAll('.apparait');
+  if ('IntersectionObserver' in window) {
+    var observateur = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (entree) {
+        if (entree.isIntersecting) { entree.target.classList.add('visible'); observateur.unobserve(entree.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    blocs.forEach(function (b) { observateur.observe(b); });
+  } else {
+    blocs.forEach(function (b) { b.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>
