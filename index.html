@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soil &amp; Share · Des potagers partagés, nourris par le compost</title>
 <meta name="description" content="Soil &amp; Share : des potagers ouverts à tous dans les quartiers, nourris par le compost des familles. Un projet d'élèves de 3e.">
-<meta property="og:title" content="Soil &amp; Share · Black gold, green life">
+<meta property="og:title" content="Soil &amp; Share · Rotten gold, green life">
 <meta property="og:description" content="Des potagers partagés, nourris par le compost des familles.">
 <meta property="og:image" content="assets/affiche.jpg">
 <meta name="theme-color" content="#4E843A">
@@ -202,47 +202,6 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .resultats div strong { display: block; font-family: var(--titre); font-weight: 400; font-size: clamp(1.45rem, 2.3vw, 1.9rem); line-height: 1.1; color: #DDEBA6; white-space: nowrap; }
 .resultats div span { display: block; font-size: .98rem; color: #D5DEC2; margin-top: .4rem; }
 
-/* ---------- Budget ---------- */
-.budget { background: var(--terre); color: #F4EEE2; }
-.budget .etiquette { color: var(--sable); }
-.budget .chapeau { color: #D9CDBB; }
-.tableau { width: 100%; border-collapse: collapse; margin-top: 2.5rem; }
-.tableau th {
-  font-family: var(--label); font-weight: 700; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase;
-  text-align: left; color: #B9AA94; padding: 0 0 .9rem; border-bottom: 1px solid rgba(255,255,255,.25);
-}
-.tableau td { padding: 1.35rem 1rem 1.35rem 0; border-bottom: 1px solid rgba(255,255,255,.14); vertical-align: baseline; }
-.tableau td:first-child { font-family: var(--titre); font-size: 1.3rem; }
-.tableau td:nth-child(2) { color: #D9CDBB; }
-.tableau .montant, .tableau th:last-child { text-align: right; padding-right: 0; }
-.tableau .montant { font-family: var(--titre); font-size: 1.5rem; white-space: nowrap; }
-.tableau tr.total td { border-bottom: 0; padding-top: 1.7rem; }
-.tableau tr.total .montant { font-size: clamp(2rem, 4.5vw, 3rem); color: var(--sable); }
-.precision { margin-top: 1.5rem; font-size: 1rem; color: #C9BCA8; max-width: 64ch; }
-
-/* ---------- Financement ---------- */
-.financement { background: #fff; }
-.debat {
-  display: inline-block; font-family: var(--label); font-weight: 800; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
-  color: #9A3D00; background: #FFE9D2; border-radius: 999px; padding: .4rem .95rem; margin-bottom: 1.2rem;
-}
-.pistes { display: grid; grid-template-columns: 1fr auto 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 3rem; align-items: stretch; }
-.piste { background: var(--creme); border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.4rem); border-top: 6px solid var(--c); }
-.piste .lettre { font-family: var(--label); font-weight: 800; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
-.piste h3 { font-size: 1.7rem; margin: .35rem 0 .9rem; }
-.piste .cle { font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); border-top: 1px solid rgba(39,34,27,.14); margin-top: 1.4rem; padding-top: 1.1rem; }
-.piste .cle small { display: block; font-family: var(--texte); font-size: .95rem; color: var(--gris); margin-top: .25rem; }
-.pesee { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .55rem; font-size: 1.02rem; }
-.pesee li { padding-left: 1.9rem; position: relative; }
-.pesee li::before {
-  position: absolute; left: 0; top: .12em; width: 1.3rem; height: 1.3rem; border-radius: 50%;
-  font-family: var(--label); font-weight: 800; font-size: .9rem; line-height: 1.3rem; text-align: center; color: #fff;
-}
-.pesee .plus::before { content: '+'; background: var(--feuille); }
-.pesee .moins::before { content: '–'; background: #B4553A; }
-.ou { align-self: center; font-family: var(--titre); font-size: 1.3rem; color: var(--gris); }
-.conclusion { margin-top: 2.2rem; font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); }
-
 /* ---------- Participer ---------- */
 .participer .grille { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .formulaire { margin-top: 2rem; display: grid; gap: 1.1rem; max-width: 520px; }
@@ -300,16 +259,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   body { font-size: 1.06rem; }
   .accueil .conteneur, .public .grille, .potagers .grille, .equipement, .participer .grille { grid-template-columns: 1fr; }
   .medaillon { width: min(72%, 300px); order: -1; }
-  .pistes { grid-template-columns: 1fr; }
-  .ou { justify-self: center; }
   .resultats { grid-template-columns: 1fr; gap: 1.1rem; }
-  .tableau thead { display: none; }
-  .tableau, .tableau tbody, .tableau tr, .tableau td { display: block; }
-  .tableau tr { padding: 1.2rem 0; border-bottom: 1px solid rgba(255,255,255,.14); }
-  .tableau tr.total { border-bottom: 0; }
-  .tableau td { padding: 0; border: 0; }
-  .tableau .montant { text-align: left; margin-top: .4rem; }
-  .tableau tr.total td { padding-top: 0; }
   .affiches { margin-top: 1rem; }
   .affiche-grande img { width: min(80%, 330px); }
   .affiches figcaption { padding-left: 135px; }
@@ -337,7 +287,6 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
       <a href="#constat" data-i18n="nav.constat">Le constat</a>
       <a href="#solution" data-i18n="nav.solution">La solution</a>
       <a href="#potagers" data-i18n="nav.potagers">Les potagers</a>
-      <a href="#budget" data-i18n="nav.budget">Budget</a>
       <a href="#participer" data-i18n="nav.participer">Participer</a>
     </nav>
     <div class="langue" role="group" aria-label="Langue / Language">
@@ -353,7 +302,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 <section class="accueil" id="accueil">
   <div class="conteneur">
     <div>
-      <p class="slogan">Black gold, green life</p>
+      <p class="slogan">Rotten gold, green life</p>
       <h1 data-i18n="hero.titre">Vos épluchures font pousser <em>des potagers.</em></h1>
       <p class="intro" data-i18n="hero.intro">Soil &amp; Share crée des potagers ouverts à tous dans les quartiers de la métropole Aix-Marseille. Pour y arriver, nous apprenons aux élèves de 6<sup>e</sup> et à leurs familles à composter à la maison.</p>
       <div class="actions">
@@ -374,7 +323,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   <div class="conteneur">
     <p class="etiquette apparait" data-i18n="constat.etiquette">01 · Le constat</p>
     <p class="question apparait" data-i18n="constat.question">Que deviennent vos coquilles d'œuf, votre marc de café et vos épluchures une fois dans la poubelle&nbsp;?</p>
-    <p class="chapeau apparait" data-i18n="constat.reponse">Le plus souvent, rien de bon&nbsp;: ils sont transportés, puis brûlés ou enfouis avec le reste. Ils pourraient pourtant devenir une terre riche, celle que les jardiniers appellent «&nbsp;l'or noir&nbsp;».</p>
+    <p class="chapeau apparait" data-i18n="constat.reponse">Le plus souvent, rien de bon&nbsp;: ils sont transportés, puis brûlés ou enfouis avec le reste. Ils pourraient pourtant devenir une terre riche&nbsp;: de l'or pour nos jardins.</p>
 
     <ul class="problemes">
       <li class="apparait" style="--c:#8DB80A">
@@ -594,86 +543,11 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   </div>
 </section>
 
-<!-- ============ BUDGET ============ -->
-<section class="budget" id="budget">
-  <div class="conteneur">
-    <p class="etiquette apparait" data-i18n="budget.etiquette">05 · Budget</p>
-    <h2 class="titre-section apparait" data-i18n="budget.titre">Ce que coûte le projet.</h2>
-    <p class="chapeau apparait" data-i18n="budget.chapeau">Deux postes seulement&nbsp;: les composteurs pour les familles, et la création des potagers dans les quartiers.</p>
-
-    <table class="tableau apparait">
-      <thead>
-        <tr>
-          <th data-i18n="budget.col1">Poste</th>
-          <th data-i18n="budget.col2">Détail</th>
-          <th data-i18n="budget.col3">Montant</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td data-i18n="budget.l1a">Composteurs</td>
-          <td data-i18n="budget.l1b">1&#8239;000 composteurs pour 1&#8239;000 familles</td>
-          <td class="montant" data-i18n="budget.l1c">45&#8239;000&nbsp;€</td>
-        </tr>
-        <tr>
-          <td data-i18n="budget.l2a">Potagers publics</td>
-          <td data-i18n="budget.l2b">20 quartiers, environ 10&#8239;000&nbsp;€ par site</td>
-          <td class="montant" data-i18n="budget.l2c">200&#8239;000&nbsp;€</td>
-        </tr>
-        <tr class="total">
-          <td data-i18n="budget.l3a">Total</td>
-          <td data-i18n="budget.l3b">Investissement de départ</td>
-          <td class="montant" data-i18n="budget.l3c">245&#8239;000&nbsp;€</td>
-        </tr>
-      </tbody>
-    </table>
-    <p class="precision apparait" data-i18n="budget.precision">Il s'agit de l'hypothèse haute. Avec un petit composteur d'appartement à 12&nbsp;€, le premier poste descend à 12&#8239;000&nbsp;€ et le total à 212&#8239;000&nbsp;€.</p>
-  </div>
-</section>
-
-<!-- ============ FINANCEMENT (bloc indépendant : peut être retiré ou remplacé sans toucher au reste) ============ -->
-<section class="financement" id="financement">
-  <div class="conteneur">
-    <p class="etiquette apparait" data-i18n="fin.etiquette">06 · Financement</p>
-    <span class="debat apparait" data-i18n="fin.debat">Débat en cours</span>
-    <h2 class="titre-section apparait" data-i18n="fin.titre">Deux pistes, et un débat dans l'équipe.</h2>
-    <p class="chapeau apparait" data-i18n="fin.chapeau">Nous ne sommes pas toutes d'accord sur la façon de financer Soil &amp; Share. Plutôt que de le cacher, nous présentons les deux idées.</p>
-
-    <div class="pistes">
-      <article class="piste apparait" style="--c:#F47A0C">
-        <span class="lettre" data-i18n="fin.a.lettre">Piste A</span>
-        <h3 data-i18n="fin.a.titre">La vente solidaire</h3>
-        <p data-i18n="fin.a.texte">Nous achetons chaque composteur 12&nbsp;€ et nous le revendons 15&nbsp;€ aux familles. La marge sert à créer les potagers.</p>
-        <ul class="pesee">
-          <li class="plus" data-i18n="fin.a.plus1">L'association reste indépendante.</li>
-          <li class="plus" data-i18n="fin.a.plus2">Chaque famille sait à quoi sert son achat.</li>
-          <li class="moins" data-i18n="fin.a.moins1">Il faut convaincre les familles une par une.</li>
-        </ul>
-        <p class="cle"><span data-i18n="fin.a.cle">3&nbsp;€ par composteur vendu</span><small data-i18n="fin.a.clenote">soit 3&#8239;000&nbsp;€ pour 1&#8239;000 familles</small></p>
-      </article>
-      <span class="ou" data-i18n="fin.ou">ou</span>
-      <article class="piste apparait" style="--c:#62A5BC">
-        <span class="lettre" data-i18n="fin.b.lettre">Piste B</span>
-        <h3 data-i18n="fin.b.titre">Le partenariat avec la Métropole</h3>
-        <p data-i18n="fin.b.texte">La Métropole Aix-Marseille-Provence propose déjà des composteurs à 10&nbsp;€ et veut réduire les déchets à la source. Nous lui demandons une subvention&nbsp;: les familles ne paient plus que 3 ou 4&nbsp;€, et les potagers sont financés.</p>
-        <ul class="pesee">
-          <li class="plus" data-i18n="fin.b.plus1">Le composteur devient accessible à tous.</li>
-          <li class="plus" data-i18n="fin.b.plus2">Moins de déchets à traiter pour la collectivité.</li>
-          <li class="moins" data-i18n="fin.b.moins1">Un dossier à défendre chaque année, sans garantie.</li>
-        </ul>
-        <p class="cle"><span data-i18n="fin.b.cle">Jusqu'à 52&#8239;950&nbsp;€ évités par an</span><small data-i18n="fin.b.clenote">notre estimation&nbsp;: 1&#8239;000 foyers × 150&nbsp;kg × 353&nbsp;€ la tonne</small></p>
-      </article>
-    </div>
-    <p class="conclusion apparait" data-i18n="fin.conclusion">Le choix n'est pas encore fait. Et vous, quelle piste choisiriez-vous&nbsp;?</p>
-  </div>
-</section>
-<!-- ============ FIN DU BLOC FINANCEMENT ============ -->
-
 <!-- ============ PARTICIPER ============ -->
 <section class="participer" id="participer">
   <div class="conteneur grille">
     <div>
-      <p class="etiquette apparait" data-i18n="part.etiquette">07 · Participer</p>
+      <p class="etiquette apparait" data-i18n="part.etiquette">05 · Participer</p>
       <h2 class="titre-section apparait" data-i18n="part.titre">Un composteur chez vous, un potager près de chez vous.</h2>
       <p class="chapeau apparait" data-i18n="part.chapeau">Réservez votre composteur ou proposez votre aide pour le potager de votre quartier.</p>
 
@@ -708,7 +582,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 
     <div class="affiches apparait">
       <figure class="affiche-grande">
-        <img src="assets/affiche.jpg" width="1400" height="1980" loading="lazy" alt="Affiche Soil and Share : le logo sur fond blanc entre deux bandes vertes, avec le slogan Black gold, green life" data-i18n-alt="part.affiche.alt">
+        <img src="assets/affiche.jpg" width="1400" height="1980" loading="lazy" alt="Affiche Soil and Share : le logo sur fond blanc entre deux bandes vertes, avec le slogan Rotten gold, green life" data-i18n-alt="part.affiche.alt">
         <figcaption data-i18n="part.affiche">Notre affiche et notre flyer</figcaption>
       </figure>
       <figure class="affiche-petite">
@@ -731,7 +605,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 
 <footer class="pied">
   <div class="conteneur">
-    <strong>Soil &amp; Share · Black gold, green life</strong>
+    <strong>Soil &amp; Share · Rotten gold, green life</strong>
     <p data-i18n="pied.texte">Projet réalisé en classe d'anglais, décembre 2026. Les réservations sont simulées.</p>
   </div>
 </footer>
@@ -742,7 +616,6 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'nav.constat': 'The problem',
     'nav.solution': 'Our solution',
     'nav.potagers': 'The gardens',
-    'nav.budget': 'Budget',
     'nav.participer': 'Get involved',
 
     'hero.titre': 'Your kitchen scraps grow <em>gardens.</em>',
@@ -754,7 +627,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 
     'constat.etiquette': '01 · The problem',
     'constat.question': 'What happens to your eggshells, coffee grounds and other organic waste after you put them in the bin?',
-    'constat.reponse': 'Most of the time, nothing good: they are collected, then burned or buried with everything else. Yet they could become rich soil, the kind gardeners call “black gold”.',
+    'constat.reponse': 'Most of the time, nothing good: they are collected, then burned or buried with everything else. Yet they could become rich soil: gold for our gardens.',
     'pb1.titre': 'Too few green spaces',
     'pb1.texte': 'Around big apartment blocks, people lack places to go outdoors, see their neighbours, reconnect with nature and switch off from screens.',
     'pb2.titre': 'Wasted food',
@@ -814,47 +687,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'res.3n': '€150–400',
     'res.3t': 'saved on food shopping every year',
 
-    'budget.etiquette': '05 · Budget',
-    'budget.titre': 'What the project costs.',
-    'budget.chapeau': 'Only two items: composters for the families, and building the gardens in the neighbourhoods.',
-    'budget.col1': 'Item',
-    'budget.col2': 'Details',
-    'budget.col3': 'Amount',
-    'budget.l1a': 'Composters',
-    'budget.l1b': '1,000 composters for 1,000 families',
-    'budget.l1c': '€45,000',
-    'budget.l2a': 'Public gardens',
-    'budget.l2b': '20 neighbourhoods, about €10,000 per site',
-    'budget.l2c': '€200,000',
-    'budget.l3a': 'Total',
-    'budget.l3b': 'Start-up investment',
-    'budget.l3c': '€245,000',
-    'budget.precision': 'This is the upper estimate. With a small indoor composter at €12, the first item falls to €12,000 and the total to €212,000.',
-
-    'fin.etiquette': '06 · Funding',
-    'fin.debat': 'Still under discussion',
-    'fin.titre': 'Two options, and a debate within the team.',
-    'fin.chapeau': 'We do not all agree on how to fund Soil &amp; Share. Rather than hide it, we are presenting both ideas.',
-    'fin.a.lettre': 'Option A',
-    'fin.a.titre': 'Selling for the cause',
-    'fin.a.texte': 'We buy each composter for €12 and sell it to families for €15. The margin pays for the gardens.',
-    'fin.a.plus1': 'The association stays independent.',
-    'fin.a.plus2': 'Every family knows what its purchase is for.',
-    'fin.a.moins1': 'Families have to be convinced one by one.',
-    'fin.a.cle': '€3 for every composter sold',
-    'fin.a.clenote': 'that is €3,000 for 1,000 families',
-    'fin.ou': 'or',
-    'fin.b.lettre': 'Option B',
-    'fin.b.titre': 'A partnership with the Metropolis',
-    'fin.b.texte': 'The Aix-Marseille-Provence Metropolis already offers composters for €10 and wants to cut waste at the source. We ask it for a grant: families pay only €3 or €4, and the gardens are funded.',
-    'fin.b.plus1': 'The composter becomes affordable for everyone.',
-    'fin.b.plus2': 'Less waste for the local authority to handle.',
-    'fin.b.moins1': 'An application to defend every year, with no guarantee.',
-    'fin.b.cle': 'Up to €52,950 saved each year',
-    'fin.b.clenote': 'our estimate: 1,000 households × 150 kg × €353 per tonne',
-    'fin.conclusion': 'The choice has not been made yet. Which option would you pick?',
-
-    'part.etiquette': '07 · Get involved',
+    'part.etiquette': '05 · Get involved',
     'part.titre': 'A composter at home, a garden near your home.',
     'part.chapeau': 'Reserve your composter or offer to help in your neighbourhood garden.',
     'form.nom': 'First and last name',
@@ -870,7 +703,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'merci.ponct': '!',
     'merci.texte': 'Your request has been noted. This site is a demonstration made for a class project: nothing has been sent or stored.',
     'part.affiche': 'Our poster and our flyer',
-    'part.affiche.alt': 'Soil and Share poster: the logo on a white background between two green bands, with the slogan Black gold, green life',
+    'part.affiche.alt': 'Soil and Share poster: the logo on a white background between two green bands, with the slogan Rotten gold, green life',
     'part.flyer.alt': 'Soil and Share flyer: a large green tree on an orange background',
 
     'equipe.etiquette': 'The team',
