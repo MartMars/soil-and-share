@@ -202,6 +202,29 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .resultats div strong { display: block; font-family: var(--titre); font-weight: 400; font-size: clamp(1.45rem, 2.3vw, 1.9rem); line-height: 1.1; color: #DDEBA6; white-space: nowrap; }
 .resultats div span { display: block; font-size: .98rem; color: #D5DEC2; margin-top: .4rem; }
 
+/* ---------- Financement ---------- */
+.financement { background: #fff; }
+.debat {
+  display: inline-block; font-family: var(--label); font-weight: 800; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+  color: #9A3D00; background: #FFE9D2; border-radius: 999px; padding: .4rem .95rem; margin-bottom: 1.2rem;
+}
+.pistes { display: grid; grid-template-columns: 1fr auto 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 3rem; align-items: stretch; }
+.piste { background: var(--creme); border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.4rem); border-top: 6px solid var(--c); }
+.piste .lettre { font-family: var(--label); font-weight: 800; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
+.piste h3 { font-size: 1.7rem; margin: .35rem 0 .9rem; }
+.piste .cle { font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); border-top: 1px solid rgba(39,34,27,.14); margin-top: 1.4rem; padding-top: 1.1rem; }
+.piste .cle small { display: block; font-family: var(--texte); font-size: .95rem; color: var(--gris); margin-top: .25rem; }
+.pesee { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .55rem; font-size: 1.02rem; }
+.pesee li { padding-left: 1.9rem; position: relative; }
+.pesee li::before {
+  position: absolute; left: 0; top: .12em; width: 1.3rem; height: 1.3rem; border-radius: 50%;
+  font-family: var(--label); font-weight: 800; font-size: .9rem; line-height: 1.3rem; text-align: center; color: #fff;
+}
+.pesee .plus::before { content: '+'; background: var(--feuille); }
+.pesee .moins::before { content: '–'; background: #B4553A; }
+.ou { align-self: center; font-family: var(--titre); font-size: 1.3rem; color: var(--gris); }
+.conclusion { margin-top: 2.2rem; font-family: var(--titre); font-size: 1.25rem; color: var(--vert-fonce); }
+
 /* ---------- Participer ---------- */
 .participer .grille { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .formulaire { margin-top: 2rem; display: grid; gap: 1.1rem; max-width: 520px; }
@@ -260,6 +283,8 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   .accueil .conteneur, .public .grille, .potagers .grille, .equipement, .participer .grille { grid-template-columns: 1fr; }
   .medaillon { width: min(72%, 300px); order: -1; }
   .resultats { grid-template-columns: 1fr; gap: 1.1rem; }
+  .pistes { grid-template-columns: 1fr; }
+  .ou { justify-self: center; }
   .affiches { margin-top: 1rem; }
   .affiche-grande img { width: min(80%, 330px); }
   .affiches figcaption { padding-left: 135px; }
@@ -287,6 +312,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
       <a href="#constat" data-i18n="nav.constat">Le constat</a>
       <a href="#solution" data-i18n="nav.solution">La solution</a>
       <a href="#potagers" data-i18n="nav.potagers">Les potagers</a>
+      <a href="#financement" data-i18n="nav.financement">Financement</a>
       <a href="#participer" data-i18n="nav.participer">Participer</a>
     </nav>
     <div class="langue" role="group" aria-label="Langue / Language">
@@ -543,11 +569,50 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   </div>
 </section>
 
+<!-- ============ FINANCEMENT (bloc indépendant : peut être retiré ou remplacé sans toucher au reste) ============ -->
+<section class="financement" id="financement">
+  <div class="conteneur">
+    <p class="etiquette apparait" data-i18n="fin.etiquette">05 · Financement</p>
+    <span class="debat apparait" data-i18n="fin.debat">Débat en cours</span>
+    <h2 class="titre-section apparait" data-i18n="fin.titre">Deux options, et un débat dans l'équipe.</h2>
+    <p class="chapeau apparait" data-i18n="fin.chapeau">Nous ne sommes pas toutes d'accord sur la façon de financer Soil &amp; Share. Plutôt que de le cacher, nous présentons les deux idées.</p>
+
+    <div class="pistes">
+      <article class="piste apparait" style="--c:#F47A0C">
+        <span class="lettre" data-i18n="fin.a.lettre">Option A</span>
+        <h3 data-i18n="fin.a.titre">La vente solidaire</h3>
+        <p data-i18n="fin.a.texte">Nous achetons chaque composteur 12&nbsp;€ et nous le revendons 15&nbsp;€ aux familles. La marge sert à créer les potagers.</p>
+        <ul class="pesee">
+          <li class="plus" data-i18n="fin.a.plus1">L'association reste indépendante.</li>
+          <li class="plus" data-i18n="fin.a.plus2">Chaque famille sait à quoi sert son achat.</li>
+          <li class="moins" data-i18n="fin.a.moins1">Il faut convaincre les familles une par une.</li>
+        </ul>
+        <p class="cle"><span data-i18n="fin.a.cle">3&nbsp;€ par composteur vendu</span><small data-i18n="fin.a.clenote">soit 3&#8239;000&nbsp;€ pour 1&#8239;000 familles</small></p>
+      </article>
+      <span class="ou" data-i18n="fin.ou">ou</span>
+      <article class="piste apparait" style="--c:#62A5BC">
+        <span class="lettre" data-i18n="fin.b.lettre">Option B</span>
+        <h3 data-i18n="fin.b.titre">Le partenariat avec la Métropole</h3>
+        <p data-i18n="fin.b.texte">La Métropole Aix-Marseille-Provence propose déjà des composteurs à 10&nbsp;€ et cherche à réduire les déchets organiques à la source. Nous lui demandons de financer une année pilote&nbsp;: 1&#8239;000 élèves de 6<sup>e</sup>, dans 3 à 5 collèges, reçoivent chacun un composteur et une initiation à la permaculture en EMC.</p>
+        <ul class="pesee">
+          <li class="plus" data-i18n="fin.b.plus1">La famille paie 10&nbsp;€ au lieu d'environ 45&nbsp;€, ou rien si la Métropole prend tout en charge.</li>
+          <li class="plus" data-i18n="fin.b.plus2">Le projet se rembourse en 12 mois, ou en moins de 2 ans si 60&nbsp;% des familles compostent vraiment.</li>
+          <li class="moins" data-i18n="fin.b.moins1">En appartement, le grand composteur en bois ne convient pas&nbsp;: il faut un lombricomposteur ou un composteur partagé.</li>
+          <li class="moins" data-i18n="fin.b.moins2">Les professeurs ne sont pas des experts en permaculture&nbsp;: il faut leur fournir des fiches prêtes à l'emploi.</li>
+        </ul>
+        <p class="cle"><span data-i18n="fin.b.cle">52&#8239;950&nbsp;€ économisés par an</span><small data-i18n="fin.b.clenote">sur le traitement des déchets (1&#8239;000 foyers × 150&nbsp;kg × 353&nbsp;€ la tonne), pour 50&#8239;000 à 60&#8239;000&nbsp;€ investis la première année</small></p>
+      </article>
+    </div>
+    <p class="conclusion apparait" data-i18n="fin.conclusion">Le choix n'est pas encore fait. Et vous, quelle option choisiriez-vous&nbsp;?</p>
+  </div>
+</section>
+<!-- ============ FIN DU BLOC FINANCEMENT ============ -->
+
 <!-- ============ PARTICIPER ============ -->
 <section class="participer" id="participer">
   <div class="conteneur grille">
     <div>
-      <p class="etiquette apparait" data-i18n="part.etiquette">05 · Participer</p>
+      <p class="etiquette apparait" data-i18n="part.etiquette">06 · Participer</p>
       <h2 class="titre-section apparait" data-i18n="part.titre">Un composteur chez vous, un potager près de chez vous.</h2>
       <p class="chapeau apparait" data-i18n="part.chapeau">Réservez votre composteur ou proposez votre aide pour le potager de votre quartier.</p>
 
@@ -616,6 +681,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'nav.constat': 'The problem',
     'nav.solution': 'Our solution',
     'nav.potagers': 'The gardens',
+    'nav.financement': 'Funding',
     'nav.participer': 'Get involved',
 
     'hero.titre': 'Your kitchen scraps grow <em>gardens.</em>',
@@ -687,7 +753,31 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
     'res.3n': '€150–400',
     'res.3t': 'saved on food shopping every year',
 
-    'part.etiquette': '05 · Get involved',
+    'fin.etiquette': '05 · Funding',
+    'fin.debat': 'Still under discussion',
+    'fin.titre': 'Two options, and a debate within the team.',
+    'fin.chapeau': 'We do not all agree on how to fund Soil &amp; Share. Rather than hide it, we are presenting both ideas.',
+    'fin.a.lettre': 'Option A',
+    'fin.a.titre': 'Selling for the cause',
+    'fin.a.texte': 'We buy each composter for €12 and sell it to families for €15. The margin pays for the gardens.',
+    'fin.a.plus1': 'The association stays independent.',
+    'fin.a.plus2': 'Every family knows what its purchase is for.',
+    'fin.a.moins1': 'Families have to be convinced one by one.',
+    'fin.a.cle': '€3 for every composter sold',
+    'fin.a.clenote': 'that is €3,000 for 1,000 families',
+    'fin.ou': 'or',
+    'fin.b.lettre': 'Option B',
+    'fin.b.titre': 'A partnership with the Metropolis',
+    'fin.b.texte': 'The Aix-Marseille-Provence Metropolis already offers composters for €10 and wants to cut organic waste at the source. We ask it to fund a pilot year: 1,000 Year 7 students (6<sup>e</sup>), in 3 to 5 schools, each receive a composter and an introduction to permaculture in civics class (EMC).',
+    'fin.b.plus1': 'Families pay €10 instead of about €45, or nothing if the Metropolis covers the full cost.',
+    'fin.b.plus2': 'The project pays for itself in 12 months, or in under 2 years if 60% of families really compost.',
+    'fin.b.moins1': 'In a flat, the big wooden composter does not fit: families need a worm composter or a shared one.',
+    'fin.b.moins2': 'Teachers are not permaculture experts: they need ready-to-use lesson sheets.',
+    'fin.b.cle': '€52,950 saved every year',
+    'fin.b.clenote': 'on waste handling (1,000 households × 150 kg × €353 per tonne), for €50,000–60,000 invested in the first year',
+    'fin.conclusion': 'The choice has not been made yet. Which option would you pick?',
+
+    'part.etiquette': '06 · Get involved',
     'part.titre': 'A composter at home, a garden near your home.',
     'part.chapeau': 'Reserve your composter or offer to help in your neighbourhood garden.',
     'form.nom': 'First and last name',
